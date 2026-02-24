@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Admin - Criativa</title>
+  <link rel="stylesheet" href="./css/styles.css" />
+</head>
+<body>
+
+<div class="container section">
+
+  <h1 class="section-title">Painel Administrativo</h1>
+  <p class="section-sub">Gerencie seus produtos com upload profissional de imagens e variações.</p>
+
+  <div id="status" class="mini" style="margin-bottom:12px"></div>
+
+  <!-- LOGIN -->
+  <div id="loginForm" class="card" style="padding:20px; margin-bottom:30px">
+    <h3>Login</h3>
+    <div class="form">
+      <input id="user" class="input" placeholder="Usuário" />
+      <input id="pass" type="password" class="input" placeholder="Senha" />
+      <button id="btnLogin" class="btn btn-gradient">Entrar</button>
+    </div>
+  </div>
+
+  <!-- ADMIN PANEL -->
+  <div id="adminPanel" style="display:none">
+
+    <div class="card" style="padding:20px; margin-bottom:30px">
+      <h3>Produto</h3>
+
+      <div class="form">
+
+        <input id="pTitle" class="input" placeholder="Título do Produto" />
+        <input id="pSubtitle" class="input" placeholder="Subtítulo (opcional)" />
+
+        <input id="pCategory" class="input" placeholder="Categoria (ex: Papelaria / Presentes / Fotografia / Eletronicos)" />
+
+        <input id="pPrice" class="input" placeholder="Preço base (ex: 89.90)" />
+        <div class="mini">Se você usar variações, o preço base pode ficar 0 (ex: Revelação de Fotos).</div>
+
+        <input id="pVariations" class="input" placeholder='Variações JSON (opcional): [{"name":"10x15","price":200}]' />
+        <div class="mini">
+          Exemplo:<br>
+          <code>[{"name":"10x15","price":200},{"name":"15x21","price":400}]</code>
+          <br>O campo <b>price</b> é em centavos.
+        </div>
+
+        <textarea id="pDesc" class="textarea" placeholder="Descrição"></textarea>
+
+        <label>
+          <input type="checkbox" id="pActive" checked />
+          Produto ativo
+        </label>
+
+        <!-- UPLOAD -->
+        <div>
+          <label>Imagem (Upload)</label>
+          <input id="pImageFile" class="input" type="file" accept="image/png,image/jpeg,image/webp" />
+          <div class="mini">Recomendado: upload. Máximo 4MB.</div>
+        </div>
+
+        <!-- URL EXTERNA -->
+        <div>
+          <label>Imagem (URL Externa)</label>
+          <input id="pImageUrl" class="input" placeholder="https://..." />
+          <div class="mini">
+            Se for imagem direta (jpg/png/webp), será baixada e salva automaticamente.
+            Links do Pinterest podem falhar se forem páginas HTML.
+          </div>
+        </div>
+
+        <!-- PREVIEW -->
+        <div>
+          <label>Prévia</label>
+          <div class="card" style="padding:12px">
+            <img id="pImagePreview"
+                 alt="Prévia"
+                 style="width:100%; max-height:220px; object-fit:cover; border-radius:14px; display:none" />
+          </div>
+        </div>
+
+        <input id="pGallery" class="input" placeholder="Galeria (URLs separadas por vírgula)" />
+
+        <div style="display:flex; gap:10px; flex-wrap:wrap">
+          <button id="btnSave" class="btn btn-gradient">Salvar</button>
+          <button id="btnClear" class="btn btn-outline">Limpar</button>
+          <button id="btnLogout" class="btn btn-outline">Sair</button>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- LISTA -->
+    <div class="card" style="padding:20px">
+      <h3>Produtos Cadastrados</h3>
+
+      <table class="table">
+        <thead>
+          <tr>
+            <th>ID</th>
+            <th>Produto</th>
+            <th>Preço</th>
+            <th>Status</th>
+            <th style="text-align:right">Ações</th>
+          </tr>
+        </thead>
+        <tbody id="tbody"></tbody>
+      </table>
+    </div>
+
+  </div>
+
+</div>
+
+<script type="module" src="./js/admin.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Criativa • Contato</title>
+  <link rel="stylesheet" href="./css/styles.css" />
+</head>
+<body>
+  <div id="site-header"></div>
+  <main class="section">
+  <div class="container">
+    <h2 class="section-title">Contato</h2>
+    <p class="section-sub">Envie uma mensagem. Ela será salva no sistema (banco) e você pode responder via WhatsApp.</p>
+
+    <div class="split" style="margin-top:18px">
+      <div class="card" style="padding:18px">
+        <h3 style="margin:0 0 10px">Formulário</h3>
+        <div class="form">
+          <input id="cName" class="input" placeholder="Seu nome" />
+          <input id="cPhone" class="input" placeholder="WhatsApp/Telefone" />
+          <input id="cEmail" class="input" placeholder="Email (opcional)" />
+          <textarea id="cMsg" class="textarea" placeholder="Mensagem"></textarea>
+          <button id="cSend" class="btn btn-primary" type="button">Enviar</button>
+          <div id="cInfo" class="mini"></div>
+        </div>
+      </div>
+
+      <div>
+        <div class="card" style="padding:18px">
+          <h3 style="margin:0 0 10px">Atalho rápido</h3>
+          <p style="margin:0 0 12px; color:rgba(15,23,42,.72); font-weight:650; line-height:1.7">
+            Prefere falar direto? Clique abaixo e envie uma mensagem no WhatsApp.
+          </p>
+          <a class="btn btn-gradient" href="https://wa.me/5511954067306" target="_blank" rel="noreferrer">Chamar no WhatsApp</a>
+        </div>
+
+        <div class="card" style="padding:18px; margin-top:14px">
+          <h3 style="margin:0 0 10px">Endereço</h3>
+          <p style="margin:0; color:rgba(15,23,42,.72); font-weight:650; line-height:1.7">
+            R. Virgínia Ferni, 1920 – Conj. Res. José Bonifácio, São Paulo – SP, 08253-001
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</main>
+
+  <div id="site-footer"></div>
+
+  <script type="module">
+    import { boot } from "./js/common.js";
+    boot("contato.html");
+  </script>
+  <script type="module" src="./js/contato.js"></script>
+</body>
+</html>

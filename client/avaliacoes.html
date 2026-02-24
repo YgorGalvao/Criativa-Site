@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Criativa • Avaliações</title>
+  <link rel="stylesheet" href="./css/styles.css" />
+</head>
+<body>
+  <div id="site-header"></div>
+  <main>
+  <section class="cta" style="padding:70px 0">
+    <div class="container">
+      <div class="rating-chip" style="background:rgba(255,255,255,.14); border-color:rgba(255,255,255,.18); color:#fff; justify-content:center">
+        ⭐ 4.8 <small style="color:rgba(255,255,255,.84)">(45 avaliações)</small>
+      </div>
+      <h2 style="margin:16px 0 6px; font-size:54px; letter-spacing:-.03em">O que os clientes dizem</h2>
+      <p style="margin:0; color:rgba(255,255,255,.86); font-weight:650; font-size:18px">
+        A nossa prioridade é oferecer uma experiência confiável: atendimento claro, organização e respeito com todos
+      </p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="grid-3">
+        <div class="card" style="padding:18px; text-align:center">
+          <div class="price" style="font-size:38px">4.8</div>
+          <div class="mini">Nota Média</div>
+        </div>
+        <div class="card" style="padding:18px; text-align:center">
+          <div class="price" style="font-size:38px">45</div>
+          <div class="mini">Total de Avaliações</div>
+        </div>
+        <div class="card" style="padding:18px; text-align:center">
+          <div class="price" style="font-size:38px">98%</div>
+          <div class="mini">Recomendariam</div>
+        </div>
+      </div>
+
+      <div style="display:flex; justify-content:space-between; align-items:center; gap:14px; flex-wrap:wrap; margin-top:26px">
+        <h3 style="margin:0">Avaliações de clientes</h3>
+        <button id="openReview" class="btn btn-gradient">Deixar Avaliação</button>
+      </div>
+
+      <div id="reviews" class="grid-3" style="margin-top:14px"></div>
+    </div>
+  </section>
+
+  <dialog id="dlg" style="border:none; border-radius:18px; max-width:560px; width: calc(100% - 24px); box-shadow: var(--shadow)">
+    <form method="dialog" class="card" style="padding:16px">
+      <div style="display:flex; justify-content:space-between; align-items:center; gap:10px">
+        <h3 style="margin:0">Enviar avaliação</h3>
+        <button class="btn btn-outline" value="cancel">Fechar</button>
+      </div>
+
+      <div class="form" style="margin-top:10px">
+        <input id="rName" class="input" placeholder="Seu nome" required />
+        <input id="rRating" class="input" type="number" min="1" max="5" value="5" />
+        <textarea id="rText" class="textarea" placeholder="Conte como foi sua experiência" required></textarea>
+        <button id="rSend" class="btn btn-primary" type="button">Enviar</button>
+        <div id="rMsg" class="mini"></div>
+      </div>
+    </form>
+  </dialog>
+</main>
+
+  <div id="site-footer"></div>
+
+  <script type="module">
+    import { boot } from "./js/common.js";
+    boot("avaliacoes.html");
+  </script>
+  <script type="module" src="./js/avaliacoes.js"></script>
+</body>
+</html>

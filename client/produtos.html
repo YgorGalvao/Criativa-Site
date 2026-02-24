@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Criativa • Produtos</title>
+  <link rel="stylesheet" href="./css/styles.css" />
+</head>
+<body>
+  <div id="site-header"></div>
+
+  <main class="section">
+    <div class="container">
+      <h2 class="section-title">Produtos</h2>
+      <p class="section-sub">Explore por categoria. Clique em um item para ver detalhes e opções.</p>
+
+      <div class="products-toolbar">
+        <label class="search" aria-label="buscar produtos">
+          🔎 <input id="q" placeholder="Buscar produtos..." />
+        </label>
+
+        <div class="pills" role="tablist" aria-label="categorias">
+          <button class="pill active" data-cat="Todos">Todos</button>
+          <button class="pill" data-cat="Fotografia">Fotografia</button>
+          <button class="pill" data-cat="Presentes">Presentes</button>
+          <button class="pill" data-cat="Papelaria">Papelaria</button>
+          <button class="pill" data-cat="Eletronicos">Eletrônicos</button>
+        </div>
+      </div>
+
+      <section id="sec-Fotografia" class="section" style="padding:0 0 34px">
+        <h2 class="section-title" style="font-size:28px">Fotografia</h2>
+        <p class="section-sub">Revelações, molduras e quadros.</p>
+        <div id="grid-Fotografia" class="product-grid"></div>
+      </section>
+
+      <section id="sec-Presentes" class="section" style="padding:0 0 34px">
+        <h2 class="section-title" style="font-size:28px">Presentes</h2>
+        <p class="section-sub">Cestas e kits para datas especiais.</p>
+        <div id="grid-Presentes" class="product-grid"></div>
+      </section>
+
+      <section id="sec-Papelaria" class="section" style="padding:0 0 34px">
+        <h2 class="section-title" style="font-size:28px">Papelaria</h2>
+        <p class="section-sub">Cadernos, canetas, marcadores e muito mais.</p>
+        <div id="grid-Papelaria" class="product-grid"></div>
+      </section>
+
+      <section id="sec-Eletronicos" class="section" style="padding:0 0 34px">
+        <h2 class="section-title" style="font-size:28px">Eletrônicos</h2>
+        <p class="section-sub">Películas, carregadores e acessórios.</p>
+        <div id="grid-Eletronicos" class="product-grid"></div>
+      </section>
+
+    </div>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script type="module">
+    import { boot } from "./js/common.js";
+    boot("produtos.html");
+  </script>
+  <script type="module" src="./js/produtos.js"></script>
+</body>
+</html>

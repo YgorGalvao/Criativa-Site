@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Criativa • Retirada & Entrega</title>
+  <link rel="stylesheet" href="./css/styles.css" />
+</head>
+<body>
+  <div id="site-header"></div>
+  <main>
+  <section class="section">
+    <div class="container">
+      <h2 class="section-title">Retirada & Entrega</h2>
+      <p class="section-sub">Escolha o formato mais conveniente: compras na loja, retirada na porta ou entrega.</p>
+
+      <div class="grid-3" style="margin-top:18px">
+        <div class="card feature">
+          <div class="iconbox">🏬</div>
+          <div>
+            <h3>Compras na Loja</h3>
+            <p>Venha nos visitar e escolha com calma. Atendimento personalizado.</p>
+          </div>
+        </div>
+        <div class="card feature">
+          <div class="iconbox">🚪</div>
+          <div>
+            <h3>Retirada na Porta</h3>
+            <p>Compre e retire com agilidade. Ideal para quem tem pressa.</p>
+          </div>
+        </div>
+        <div class="card feature">
+          <div class="iconbox">🛵</div>
+          <div>
+            <h3>Entrega</h3>
+            <p>Receba sem sair de casa. Praticidade e conforto.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:0">
+    <div class="container">
+      <h2 class="section-title" style="text-align:center">Como funciona cada modalidade</h2>
+
+      ${step(1,"Compras na Loja",[
+        "Venha nos visitar: Estamos localizados em R. Virgínia Ferni, 1920, Conj. Res. José Bonifácio",
+        "Escolha com calma: Nossa equipe está pronta para te ajudar a encontrar o que precisa",
+        "Pagamento facilitado: Aceitamos dinheiro, cartões e PIX"
+      ])}
+
+      ${step(2,"Retirada na Porta",[
+        "Peça pelo WhatsApp: Informe o que precisa e confirme disponibilidade",
+        "Retire com agilidade: Combine o horário e retire sem filas",
+        "Pagamento por PIX/cartão: Consulte opções no atendimento"
+      ])}
+
+      ${step(3,"Entrega",[
+        "Combine o pedido: Selecione produtos e informe endereço",
+        "Frete conforme região: Consultar taxa e prazo no WhatsApp",
+        "Receba em casa: Comodidade e segurança"
+      ])}
+    </div>
+  </section>
+</main>
+
+  <div id="site-footer"></div>
+
+  <script type="module">
+    import { boot } from "./js/common.js";
+    boot("retirada-entrega.html");
+  </script>
+  
+</body>
+</html>

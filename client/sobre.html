@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Criativa • Sobre</title>
+  <link rel="stylesheet" href="./css/styles.css" />
+</head>
+<body>
+  <div id="site-header"></div>
+  <main class="section">
+  <div class="container">
+    <h2 class="section-title">Sobre</h2>
+    <p class="section-sub">
+      Atendimento humano, espaço seguro, empreendedorismo feminino e foco no cliente.
+    </p>
+
+    <div class="grid-3" style="margin-top:18px">
+      <div class="card" style="padding:18px">
+        <h3 style="margin:0 0 8px">Atendimento Humano</h3>
+        <p>Tratamos cada cliente com respeito, empatia e atenção individualizada.</p>
+      </div>
+      <div class="card" style="padding:18px">
+        <h3 style="margin:0 0 8px">Ambiente Seguro</h3>
+        <p>Espaço acolhedor para todos, especialmente para a comunidade LGBTQ+.</p>
+      </div>
+      <div class="card" style="padding:18px">
+        <h3 style="margin:0 0 8px">Foco no Cliente</h3>
+        <p>Praticidade, rapidez e soluções que realmente resolvem suas necessidades.</p>
+      </div>
+    </div>
+
+    <div class="section" style="padding: 40px 0 0">
+      <h2 class="section-title" style="text-align:center">Onde Estamos</h2>
+      <p class="section-sub" style="text-align:center">Visite nossa loja e conheça nosso espaço acolhedor</p>
+
+      <div class="card" style="padding:18px; display:grid; grid-template-columns: 1fr 1.2fr; gap:16px; align-items:stretch">
+        <div>
+          <h4 style="margin:0 0 10px">Endereço</h4>
+          <p style="margin:0 0 10px; color:rgba(15,23,42,.72); font-weight:650; line-height:1.7">
+            R. Virgínia Ferni, 1920 – Conj. Res. José Bonifácio, São Paulo – SP, 08253-001
+          </p>
+          <a class="btn btn-outline" href="https://www.google.com/maps/search/?api=1&query=R.%20Virg%C3%ADnia%20Ferni,%201920%20-%20S%C3%A3o%20Paulo%20-%20SP" target="_blank" rel="noreferrer">
+            Abrir no Google Maps
+          </a>
+        </div>
+        <div class="card" style="background:#e5e7eb; border:none; display:grid; place-items:center; border-radius:18px">
+          <div class="mini">Aqui você pode embutir um mapa (iframe do Google Maps)</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</main>
+
+  <div id="site-footer"></div>
+
+  <script type="module">
+    import { boot } from "./js/common.js";
+    boot("sobre.html");
+  </script>
+  
+</body>
+</html>

@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Criativa • Produto</title>
+  <link rel="stylesheet" href="./css/styles.css" />
+</head>
+<body>
+  <div id="site-header"></div>
+  <main class="section">
+  <div class="container">
+    <a class="btn btn-outline" href="produtos.html">← Voltar</a>
+
+    <div id="wrap" class="split" style="margin-top:18px">
+      <div class="card" style="padding:14px">
+        <div id="gallery" class="media-round" style="box-shadow:none">
+          <img id="mainImg" alt="" src=" " style="height:420px"/>
+        </div>
+        <div id="thumbs" style="display:flex; gap:10px; margin-top:12px; flex-wrap:wrap"></div>
+      </div>
+
+      <div>
+        <div id="cat" class="tag"></div>
+        <h1 id="title" class="section-title" style="margin-top:10px"></h1>
+        <p id="subtitle" class="section-sub"></p>
+
+        <div style="display:flex; align-items:baseline; gap:10px; margin: 10px 0 18px">
+          <div id="price" class="price"></div>
+          <div class="mini">* valores podem variar conforme opções</div>
+        </div>
+
+        <div id="variations" class="card" style="padding:16px; margin-bottom:16px; display:none">
+          <h3 style="margin:0 0 10px">Opções</h3>
+          <div id="variationsList" class="pills" style="margin:0"></div>
+          <div class="mini" style="margin-top:10px">Selecione uma opção para atualizar o valor.</div>
+        </div>
+
+        <div class="card" style="padding:16px">
+          <h3 style="margin:0 0 8px">Descrição</h3>
+          <p id="desc" style="margin:0; color: var(--muted); font-weight:650; line-height:1.7"></p>
+        </div>
+
+        <div style="margin-top:16px; display:flex; gap:12px; flex-wrap:wrap">
+          <a id="cta" class="btn btn-primary" href="#" target="_blank" rel="noreferrer">Consultar no WhatsApp</a>
+          <a class="btn btn-gradient" href="contato.html">Falar com a loja</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</main>
+
+  <div id="site-footer"></div>
+
+  <script type="module">
+    import { boot } from "./js/common.js";
+    boot("produtos.html");
+  </script>
+  <script type="module" src="./js/produto.js"></script>
+</body>
+</html>
